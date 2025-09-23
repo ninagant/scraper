@@ -76,3 +76,6 @@ See [`coin_gecko_data.csv`](coin_gecko_data.csv) for sample output.
 
 See [`requirements.txt`](requirements.txt) for all dependencies.
 
+## Note
+
+The coin_gecko_scraper.cpython-313.pyc
