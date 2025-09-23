@@ -78,4 +78,4 @@ See [`requirements.txt`](requirements.txt) for all dependencies.
 
 ## Note
 
-The coin_gecko_scraper.cpython-313.pyc
+The coin_gecko_scraper.cpython-313.pyc should be in the __pycache__ folder
